@@ -1,0 +1,8 @@
+# Unapproved previews, local preview tooling, backups, and working notes
+.previews/
+.tools/
+NOTES.md
+NOTES.md*
+*.bak
+*.tmp
+.DS_Store

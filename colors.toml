@@ -1,0 +1,32 @@
+# Arc Knight — Deep Carbon Graphite (1A)
+mode = "dark"
+
+accent = "#56ccf2"
+selection = "#1d3549"
+muted = "#5e7085"
+
+background = "#10141b"
+dark_background = "#0b0e14"
+darker_background = "#07090d"
+lighter_background = "#1a212c"
+
+foreground = "#dce6f2"
+dark_foreground = "#8b9db3"
+light_foreground = "#bac9db"
+bright_foreground = "#f2f7fc"
+
+red = "#d95b66"
+yellow = "#e0b354"
+orange = "#d98952"
+green = "#63c7a0"
+cyan = "#56ccf2"
+blue = "#6fa3e6"
+magenta = "#a98be0"
+brown = "#8c7258"
+
+bright_red = "#eb7882"
+bright_yellow = "#f0c975"
+bright_green = "#82dbb8"
+bright_cyan = "#7cddfa"
+bright_blue = "#8fbbf2"
+bright_magenta = "#c2a8f0"
