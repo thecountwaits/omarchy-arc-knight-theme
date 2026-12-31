@@ -14,3 +14,4 @@
 5. **Publishing hygiene**:
    - Repo name `omarchy-arc-knight-theme` matches `omarchy theme install` naming conventions (installs as `arc-knight`).
    - Keep only publishable theme assets (`colors.toml`, `backgrounds/`, `preview.png`, `README.md`, `AGENTS.md`, `.gitignore`) tracked in git. Never commit `.previews/` or `.tools/`.
+   - Always set descriptive GitHub repository topics (tags) and submit every published theme to the official Omarchy Theme Marketplace (`https://themes.omarchy.org/` via `omacom/omarchy-theme-registry`'s `submit-theme.yml` issue form — providing a 1-click pre-filled URL if `omacom` OAuth restrictions block `gh`).
